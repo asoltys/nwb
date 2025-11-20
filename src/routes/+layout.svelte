@@ -9,9 +9,8 @@
 	data-theme="light"
 >
 	<div class="flex items-center justify-center gap-2">
-		<img src="/bitcoin.svg" />
 		<div>
-			<a href="/" class="mx-auto text-2xl">Adamant</a>
+			<a href="/" class="mx-auto text-2xl">Arktik Wallet</a>
 		</div>
 	</div>
 
