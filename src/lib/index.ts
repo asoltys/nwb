@@ -52,3 +52,14 @@ export const network = {
 }[NET];
 
 export const api = "https://mempool.space/api";
+
+import { SingleKey, Wallet } from "@arkade-os/sdk";
+
+const identity = SingleKey.fromHex(
+	"ce66c68f8875c0c98a502c666303dc183a21600130013c06f9d1edf60207abf2",
+);
+
+export const wallet = await Wallet.create({
+	identity,
+	arkServerUrl: "https://arkade.computer",
+});

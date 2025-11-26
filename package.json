@@ -30,12 +30,14 @@
 		"vite": "^7.0.4"
 	},
 	"dependencies": {
+		"@arkade-os/sdk": "^0.3.7",
 		"@iconify/iconify": "^3.1.1",
 		"@scure/base": "^1.2.6",
 		"@scure/bip32": "^1.7.0",
 		"@scure/bip39": "^1.6.0",
 		"@scure/btc-signer": "^1.8.1",
 		"@sveltejs/adapter-static": "^3.0.8",
+		"@zerodevx/svelte-toast": "^0.9.6",
 		"daisyui": "^5.0.46",
 		"iconify-icon": "^3.0.0"
 	}
