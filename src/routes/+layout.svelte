@@ -1,50 +1,26 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import { wallet } from '$lib';
-	import { toast, SvelteToast } from '@zerodevx/svelte-toast';
 	import '../app.css';
 
-	let showNotification = (m) => {
-		toast.pop();
-
-		toast.push(m, {
-			theme: {
-				'--toastBarBackground': '#FFCE22'
-			}
-		});
-	};
-
 	let { children } = $props();
-	let process = async (notification) => {
-		console.log('GOT', notification);
-		switch (notification.type) {
-			case 'vtxo':
-				for (const vtxo of notification.newVtxos) {
-					console.log(`Received payment of ${vtxo.value} sats`);
-
-					showNotification(`Received ${vtxo.value} sats!`);
-				}
-				break;
-		}
-	};
-
-	let stop;
-	onMount(() => {
-		wallet.notifyIncomingFunds(process);
-	});
 </script>
 
-<div
-	class="container mx-auto max-w-3xl space-y-5 rounded-2xl bg-gray-100 p-8 text-xl shadow-lg"
-	data-theme="light"
->
-	<div class="flex items-center justify-center gap-2">
-		<div>
-			<a href="/" class="mx-auto text-2xl">Arktik Wallet</a>
+<div class="min-h-screen bg-gradient-to-b from-green-50 to-amber-50">
+	<nav class="bg-green-800 p-4 text-white shadow-lg">
+		<div class="container mx-auto flex items-center justify-between">
+			<a href="/" class="text-2xl font-bold">Our Farm & Ranch</a>
+			<div class="flex gap-6">
+				<a href="/" class="hover:text-green-200">Home</a>
+				<a href="/about" class="hover:text-green-200">About</a>
+				<a href="/contact" class="hover:text-green-200">Contact</a>
+			</div>
 		</div>
-	</div>
+	</nav>
 
-	{@render children()}
+	<main class="container mx-auto p-8">
+		{@render children()}
+	</main>
+
+	<footer class="bg-green-800 p-6 text-center text-white">
+		<p>Our Farm & Ranch</p>
+	</footer>
 </div>
-
-<SvelteToast options={{ reversed: true, intro: { y: 192 } }} />
