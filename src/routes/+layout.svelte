@@ -4,23 +4,63 @@
 	let { children } = $props();
 </script>
 
-<div class="min-h-screen bg-gradient-to-b from-green-50 to-amber-50">
-	<nav class="bg-green-800 p-4 text-white shadow-lg">
-		<div class="container mx-auto flex items-center justify-between">
-			<a href="/" class="text-2xl font-bold">Our Farm & Ranch</a>
-			<div class="flex gap-6">
-				<a href="/" class="hover:text-green-200">Home</a>
-				<a href="/about" class="hover:text-green-200">About</a>
-				<a href="/contact" class="hover:text-green-200">Contact</a>
+<div class="page-wrapper">
+	<!-- Navigation -->
+	<nav class="nav-main">
+		<div class="container-wide flex items-center justify-between">
+			<a href="/" class="nav-logo">Northwest Bay Ranch</a>
+			<div class="flex items-center gap-8">
+				<a href="/" class="nav-link">Home</a>
+				<a href="/about" class="nav-link">About</a>
+				<a href="/contact" class="nav-link">Contact</a>
 			</div>
 		</div>
 	</nav>
 
-	<main class="container mx-auto p-8">
+	<!-- Main Content -->
+	<main>
 		{@render children()}
 	</main>
 
-	<footer class="bg-green-800 p-6 text-center text-white">
-		<p>Our Farm & Ranch</p>
+	<!-- Footer -->
+	<footer class="footer-main">
+		<div class="container-wide">
+			<div class="grid gap-12 md:grid-cols-3">
+				<!-- Brand Column -->
+				<div>
+					<p class="footer-logo">Northwest Bay Ranch</p>
+					<p class="text-sm leading-relaxed opacity-80">
+						A new chapter begins. Fresh produce, pasture-raised animals,
+						and the simple beauty of life on the land.
+					</p>
+				</div>
+
+				<!-- Quick Links -->
+				<div>
+					<p class="text-label mb-4" style="color: var(--color-wheat);">Explore</p>
+					<div class="flex flex-col gap-2">
+						<a href="/" class="text-sm">Home</a>
+						<a href="/about" class="text-sm">Our Story</a>
+						<a href="/contact" class="text-sm">Get in Touch</a>
+					</div>
+				</div>
+
+				<!-- Contact Info -->
+				<div>
+					<p class="text-label mb-4" style="color: var(--color-wheat);">Visit Us</p>
+					<p class="text-sm opacity-80">
+						2632 Northwest Bay Road<br>
+						Opening Spring 2026
+					</p>
+				</div>
+			</div>
+
+			<!-- Bottom Bar -->
+			<div class="mt-12 border-t border-white/10 pt-6 text-center">
+				<p class="text-xs opacity-60">
+					&copy; 2026 Northwest Bay Ranch. All rights reserved.
+				</p>
+			</div>
+		</div>
 	</footer>
 </div>
