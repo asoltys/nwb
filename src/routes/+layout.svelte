@@ -8,7 +8,9 @@
 	<!-- Navigation -->
 	<nav class="nav-main">
 		<div class="container-wide flex items-center justify-between">
-			<a href="/" class="nav-logo">Northwest Bay Ranch</a>
+			<a href="/" class="nav-logo">
+				<img src="/logo.svg" alt="Northwest Bay Ranch" class="h-12" />
+			</a>
 			<div class="flex items-center gap-8">
 				<a href="/" class="nav-link">Home</a>
 				<a href="/about" class="nav-link">About</a>
@@ -28,7 +30,7 @@
 			<div class="grid gap-12 md:grid-cols-3">
 				<!-- Brand Column -->
 				<div>
-					<p class="footer-logo">Northwest Bay Ranch</p>
+					<img src="/logo.svg" alt="Northwest Bay Ranch" class="h-14 brightness-0 invert opacity-90" />
 					<p class="text-sm leading-relaxed opacity-80">
 						A new chapter begins. Fresh produce, pasture-raised animals,
 						and the simple beauty of life on the land.

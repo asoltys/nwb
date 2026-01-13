@@ -3,7 +3,20 @@
     "allow": [
       "Bash(bun run test)",
       "Bash(bun install)",
-      "Bash(bun run build:*)"
+      "Bash(bun run build:*)",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(curl:*)",
+      "Skill(frontend-design)",
+      "Bash(ffprobe:*)",
+      "Bash(for t in 10 30 50 70 90 110 130 150 170 190 210 230)",
+      "Bash(do)",
+      "Bash(ffmpeg:*)",
+      "Bash(done)",
+      "Bash(ls:*)",
+      "Bash(for t in 145 155 160 200 215 220)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []
